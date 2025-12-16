@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Krishna Bansal | Frontend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:#e5e7eb;
+    }
+
+    /* HEADER FIX */
+    header{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      padding:40px 10%;
+      background:#020617;
+    }
+
+    .profile-img{
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid #38bdf8;
+    }
+
+    .header-text h1{
+      font-size:36px;
+      color:#38bdf8;
+    }
+
+    .header-text p{
+      margin-top:10px;
+      font-size:18px;
+      max-width:600px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:10px 18px;
+      background:#38bdf8;
+      color:#020617;
+      border-radius:6px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    h2{
+      font-size:28px;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#1e293b;
+      padding:8px 14px;
+      margin:6px;
+      border-radius:20px;
+      font-size:14px;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#020617;
+      padding:20px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    .card a{
+      display:inline-block;
+      margin-top:10px;
+      color:#38bdf8;
+      text-decoration:none;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#020617;
+      font-size:14px;
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width:768px){
+      header{
+        flex-direction:column;
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="./Profile.jpg" alt="Krishna Bansal" class="profile-img">
+
+  <div class="header-text">
+    <h1>Krishna Bansal</h1>
+    <p>
+      Frontend Developer | Backend Developer | Full Stack Developer | React • JavaScript • Angular • HTML • CSS • OOPs | Problem Solver |  
+      Passionate about building clean, scalable web applications.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+</header>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Angular</span>
+    <span>Java</span>
+    <span>Node.js</span>
+    <span>MongoDB</span>
+    <span>Git & GitHub</span>
+  </div>
+  <section>
+  <h2>About Me</h2>
+  <p style="font-size:18px; line-height:1.7; max-width:950px;">
+  I am a passionate <b>Frontend Developer</b> with hands-on experience in building 
+  responsive, user-friendly, and scalable web applications. I work with modern 
+  technologies like <b>HTML, CSS, JavaScript, React, Angular, and Node.js</b> to 
+  convert ideas and designs into clean, functional, and high-performance websites.
+  <br><br>
+  Along with frontend development, I have a strong foundation in <b>Java</b> and 
+  <b>Data Structures & Algorithms</b>. I am a confident problem solver and have solved 
+  numerous coding problems on <b>LeetCode</b>, which helps me write efficient, 
+  optimized, and maintainable code.
+  <br><br>
+  I am currently <b>placed at Infosys</b> and also enjoy helping learners understand 
+  programming fundamentals, Java concepts, and problem-solving techniques. 
+  I love guiding beginners, sharing practical knowledge, and delivering 
+  high-quality solutions to real-world problems.
+</p>
+</section>
+</section>
+<section>
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Notes App</h3>
+      <p>Notes app with local storage support, autosave, and delete functionality.</p>
+      <a href="https://imkrishnabansal.github.io/Quiz-App/">Live →</a>
+    </div>
+
+    <div class="card">
+      <h3>Event Planner (Riwayat)</h3>
+      <p>Admin dashboard with task, vendor, and budget management.</p>
+      <a href="https://github.com/imkrishnabansal/Riwayat-ByteWave">GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>Weather-App</h3>
+      <p>Weather tracking system and shows updated</p>
+      <a href="https://github.com/imkrishnabansal/Weather">GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+<p>Email: <b><a href="mailto:lalibansal454@gmail.com">lalibansal454@gmail.com</a></b></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/imkrishnabansal/" style="color:#38bdf8">LinkedIn Profile</a></p>
+  <p>GitHub: <a href="https://github.com/imkrishnabansal" style="color:#38bdf8">GitHub Profile</a></p>
+</section>
+
+<footer>
+  © 2025 Krishna Bansal | Portfolio
+</footer>
+
+</body>
+</html>
